@@ -1,0 +1,49 @@
+.container{
+    width: 1000px;
+    height: 400px;
+    top: 20%;
+    left: 15%;
+    background-color: aquamarine;
+    border-radius: 10px;
+    position: absolute;
+    z-index: -1;
+}
+.box{
+    display: inline-block;
+    width: 200px;
+    height: 200px;
+    top: 20px;
+    border: solid green 2px;
+    position: relative;
+    border-radius: 10px;
+    margin: 20px;
+    text-align: top;
+    text-align: center;
+    background-size: cover;
+    background-position: center top;
+}
+a{
+    color: black;
+}
+.home{
+    background-image: url("home.jpeg");
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+    background-position: center top;
+    background-size: cover;   
+    z-index: 1;
+}
+header{
+    text-align: center;
+    z-index: 10;
+    border-radius: 100px;    
+}
+.textbox{
+    position: absolute;
+}
+img{
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+}
