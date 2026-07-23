@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HolyGrail</title>
+    <link rel="stylesheet" href="HolyGrail.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+          <h1>
+            HEADER: I didn't change how the position was set so it should still be set to "static". The header is positioned here usuing a grid and fr units (fractional unit). An fr unit is a flexible unit. When setting up the "grid-template-area", I made the whole top row "header header header" so that the top of the page is made the header.  Later in the css I set the header display as "flex". This basically makes the header stretch to fit the text that I have here. I believe the flex here mostly works for the y-axis, because, in the grid template, I have the header set to auto. I also am justifying the header with space-between. This sets the beging of the header flush with the left/start and the end of the header flsuh with the right/end. The text is set to center. For all elements here, the grid is set to have a 10px gap between each item. The whole grid has a height set to 100vh. So everything doesn't look too complex. (Usually a header is not this long so everything wouldn't be so smashed below it.) </h1>
+        </header>
+      
+        <nav>
+           <h2>
+             NAV: I didn't change how the position was set so it should still be set to "static". In the grid-template-area, I placed the nav in the second row and the first column. This sets it to the left and under the header. Within the template, it's width is set to 200px and it's height is set to "auto". I believe this will allow it to grow as needed but otherwise just fills the space untill the height of 100vh is met. It has a margin of .5rem which is usually 16px.
+           </h2>
+        </nav>
+      
+        <main>
+            <h2>
+                MAIN: I didn't change how the position was set so it should still be set to "static". The main is set in the middle row and middle column in the grid template. This sets it to the center of the page and in the middle of all items/elements. The MAIN has a height and width set to 1fr. This makes it fill the space in the middle of all the items. 
+            </h2>
+           
+        </main>
+      
+        <aside>
+          <h2>
+            ASIDE: I didn't change how the position was set so it should still be set to "static". The aside is set in the last/3rd column and in the middle row in the grid template. This places it to the right of the main. It's width is 200px and it's height is set to "auto". It's margin is .5rem whixh is usually 16px. The aside has the same positioning and formatting as the Nav but flipped to the right side instead of the left.
+        </h2>
+        </aside>
+      
+        <footer>
+        <h2>
+            FOOTER: I didn't change how the position was set so it should still be set to "static". The footer is placed in the entire 3rd row of the grid template. This causes it to span across the page under all other items. The positioning is basically the same for the footer and header. The footer is just at the bottom of the page. 
+        </h2>
+        </footer>
+      </div>
+</body>
+</html>
