@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Making a List and Checking it Twice</title>
+</head>
+<body>
+    <script>
+
+        let header = document.createElement("header");
+        header.textContent = "Spring Flowers in Indiana";
+        header.style.textAlign = "center"
+        header.style.fontSize = "200%"
+        document.body.append(header);
+
+        let para = document.createElement("p");
+        para.textContent = "Springtime in Indiana is never predictable, it could be filled with sunshine, rain, and even snow. The best way to prepare for Spring is to keep a range of clothing handy, because you never know whatthe weather will bring.";
+        document.body.append(para);
+
+        let list = document.createElement("ul");
+        document.body.append(list);
+
+        let listItem1 = document.createElement("li");
+        listItem1.textContent = "Daffodile, golden yellow rays of sunlight";
+        list.append(listItem1);
+        document.body.append(list);
+
+        let listItem2 = document.createElement("li");
+        listItem2.textContent = "Crocus, purple carpets";
+        list.append(listItem2);
+        document.body.append(list);
+
+        let listItem3 = document.createElement("li");
+        listItem3.textContent = "Iris, multi-coloured spectacle";
+        list.append(listItem3);
+        document.body.append(list);
+
+    </script>
+</body>
+</html>
